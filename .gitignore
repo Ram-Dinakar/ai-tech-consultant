@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.env
+chroma_db/
+followups.json
+sample_proposal.md
+.DS_Store
